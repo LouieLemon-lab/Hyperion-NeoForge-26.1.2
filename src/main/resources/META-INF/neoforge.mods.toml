@@ -1,0 +1,29 @@
+modLoader = "javafml"
+loaderVersion = "[1,)"
+license = "MIT"
+
+[[mods]]
+modId = "hyperion"
+version = "${version}"
+displayName = "Hyperion"
+description = '''Adds the Hyperion sword with Wither Impact ability.'''
+
+[[mixins]]
+config = "hyperion.mixins.json"
+
+[[mixins]]
+config = "hyperion.client.mixins.json"
+
+[[dependencies.hyperion]]
+modId = "neoforge"
+type = "required"
+versionRange = "[${neo_version},)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.hyperion]]
+modId = "minecraft"
+type = "required"
+versionRange = "[${minecraft_version}]"
+ordering = "NONE"
+side = "BOTH"
