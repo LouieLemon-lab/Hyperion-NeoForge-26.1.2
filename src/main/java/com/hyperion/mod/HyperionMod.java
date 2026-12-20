@@ -48,6 +48,11 @@ public class HyperionMod {
                 LOGGER.info("Hyperion mixin audit finished");
             });
         }
+        // Test flag (-Dhyperion.selfTest=true): run the teleport self-test on the test server.
+        if (Boolean.getBoolean("hyperion.selfTest")) {
+            NeoForge.EVENT_BUS.addListener((net.neoforged.neoforge.event.server.ServerStartedEvent event) ->
+                HyperionSelfTest.run(event.getServer()));
+        }
         LOGGER.info("Hyperion mod loaded!");
     }
 }
