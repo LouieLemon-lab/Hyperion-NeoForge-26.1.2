@@ -27,7 +27,7 @@ A NeoForge mod for Minecraft **26.1.2** that adds the Hyperion sword from Hypixe
 - **Enchantments:** it only accepts vanilla sword enchantments. They also boost Wither Impact:
   - **Sharpness:** +6% Wither Impact damage per level.
   - **Smite and Bane of Arthropods:** +20% per level against their mob types.
-- **No arm swing:** right-clicking doesn't swing your arm or make the sword dip.
+- **Steady in your hand:** right-clicking doesn't swing your arm or make the sword dip, and neither does switching to it.
 
 ## Recipe
 
